@@ -1,0 +1,22 @@
+# Ambiente virtual Python
+.venv/
+__pycache__/
+*.pyc
+
+# Credenciais sensíveis
+.env
+
+# Logs e backups (gerados automaticamente)
+logs/
+backups/
+*.log
+sqlnet.log
+
+# Metabase (binário pesado + plugins extraídos + logs)
+bi/metabase.jar
+bi/plugins/
+bi/metabase.log
+bi/metabase.db.*
+
+# Documentação pesada do Oracle (218MB)
+docs/TABELAS BD ORACLE.xlsx

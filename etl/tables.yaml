@@ -1,0 +1,120 @@
+tables:
+- oracle_name: MSPRODUTO
+  pg_name: msproduto
+  primary_key:
+  - CODPROD
+  incremental_column: DTULTALTER
+  full_reload: false
+  enabled: true
+- oracle_name: MSSECAO
+  pg_name: mssecao
+  primary_key:
+  - CODSEC
+  incremental_column: null
+  full_reload: true
+  enabled: true
+- oracle_name: MSMARCA
+  pg_name: msmarca
+  primary_key:
+  - CODMARCA
+  incremental_column: null
+  full_reload: true
+  enabled: true
+- oracle_name: MSFUNC
+  pg_name: msfunc
+  primary_key:
+  - MATRICULA
+  incremental_column: DTULTALTER
+  full_reload: false
+  enabled: true
+- oracle_name: MSTIPODOC
+  pg_name: mstipodoc
+  primary_key:
+  - CODOPER
+  incremental_column: null
+  full_reload: true
+  enabled: true
+- oracle_name: MSCODBARRA
+  pg_name: mscodbarra
+  primary_key:
+  - CODBARRA
+  incremental_column: null
+  full_reload: true
+  enabled: true
+- oracle_name: MSMOV
+  pg_name: msmov
+  primary_key:
+  - ID
+  incremental_column: null
+  full_reload: true
+  enabled: true
+- oracle_name: MSNF
+  pg_name: msnf
+  primary_key:
+  - NUMTRANS
+  incremental_column: DTULTALTER
+  full_reload: false
+  enabled: true
+- oracle_name: MSRATEIOCC
+  pg_name: msrateiocc
+  primary_key:
+  - ID
+  incremental_column: null
+  full_reload: true
+  enabled: true
+- oracle_name: MSLANCRATEIO
+  pg_name: mslancrateio
+  primary_key:
+  - IDPARCELA
+  incremental_column: null
+  full_reload: true
+  enabled: true
+- oracle_name: MSCENTROCUSTO
+  pg_name: mscentrocusto
+  primary_key:
+  - ID
+  incremental_column: null
+  full_reload: true
+  enabled: true
+- oracle_name: MSCOB
+  pg_name: mscob
+  primary_key:
+  - CODCOB
+  incremental_column: null
+  full_reload: true
+  enabled: true
+- oracle_name: MSBANCO
+  pg_name: msbanco
+  primary_key:
+  - CODBANCO
+  incremental_column: null
+  full_reload: true
+  enabled: true
+- oracle_name: MSCONTA
+  pg_name: msconta
+  primary_key:
+  - ID
+  incremental_column: null
+  full_reload: true
+  enabled: true
+- oracle_name: MSLANC
+  pg_name: mslanc
+  primary_key:
+  - IDLANC
+  incremental_column: DTEMISSAO
+  full_reload: false
+  enabled: true
+- oracle_name: MSPARCELAS
+  pg_name: msparcelas
+  primary_key:
+  - ID
+  incremental_column: null
+  full_reload: true
+  enabled: true
+- oracle_name: MSCLIENTE
+  pg_name: mscliente
+  primary_key:
+  - CODCLI
+  incremental_column: DTULTALTER
+  full_reload: false
+  enabled: true
