@@ -1,0 +1,27 @@
+tables:
+  - pg_name: financeirolancamento
+    incremental_column: idfinanceiro
+    where_clause: "pagamento >= '2026-01-01'"
+  - pg_name: contacorrentelancamento
+    incremental_column: id
+    where_clause: "datahora >= '2026-01-01'"
+  - pg_name: contacorrente
+    full_reload: true
+  - pg_name: pagamento
+    incremental_column: id
+    where_clause: "datavencimento >= '2026-01-01'"
+  - pg_name: operacao
+    incremental_column: id
+    where_clause: "data >= '2026-01-01'"
+  - pg_name: entidade
+    incremental_column: id
+  - pg_name: financeiro
+    incremental_column: id
+    where_clause: "(vencimento >= '2026-01-01' OR emissao >= '2026-01-01' OR pagamento >= '2026-01-01')"
+  - pg_name: tipodocumentofinanceiro
+    full_reload: true
+  - pg_name: notafiscal
+    incremental_column: id
+    where_clause: "emissao >= '2026-01-01'"
+  - pg_name: planocontas
+    full_reload: true
